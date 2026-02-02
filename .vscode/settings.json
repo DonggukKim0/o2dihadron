@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "JCorrAnalysisRun3.C": "cpp",
+        "extract2DLF_Run3.C": "cpp",
+        "iostream": "cpp"
+    }
+}
